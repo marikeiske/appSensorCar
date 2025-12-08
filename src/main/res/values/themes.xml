@@ -1,0 +1,10 @@
+<resources>
+
+    <style name="Theme.AppSensoresCarro" parent="android:Theme.Material.Light.DarkActionBar" />
+
+    <style name="Theme.AppCompat" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+    </style>
+</resources>
